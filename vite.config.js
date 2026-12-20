@@ -5,3 +5,7 @@ export default defineConfig({
     tailwindcss(),
   ],
 })
+export default defineConfig({
+  base: '/005/',
+  plugins: [react(), tailwindcss()],
+})

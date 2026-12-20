@@ -2,7 +2,7 @@ import Accueil from './page/Accueil';
 import Catalogue from './page/Catalogue';
 import Contact from './page/Contact';
 import './App.css';
-import { BrowserRouter, NavLink, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, HashRouter, NavLink, Route, Routes } from 'react-router-dom';
 import Details from './page/Details';
 import { useState } from 'react';
 import NouvelArticle from './page/NouvelArticle';
@@ -14,7 +14,7 @@ export default function App() {
     setArticles([...articles, { id, ...data }]);
   };
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="min-h-screen bg-slate-50 text-slate-800">
         <nav className="bg-slate-900 shadow-md">
           <div className="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -36,6 +36,6 @@ export default function App() {
           </Routes>
         </main>
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }

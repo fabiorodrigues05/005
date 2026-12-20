@@ -1,0 +1,8 @@
+nav a {
+  color: white;
+}
+
+nav a:hover,
+nav a.active {
+  color: #34d399;
+}

@@ -2,7 +2,7 @@ import Accueil from './page/Accueil';
 import Catalogue from './page/Catalogue';
 import Contact from './page/Contact';
 import './App.css';
-import { BrowserRouter, HashRouter, NavLink, Route, Routes } from 'react-router-dom';
+import {HashRouter, NavLink, Route, Routes } from 'react-router-dom';
 import Details from './page/Details';
 import { useState } from 'react';
 import NouvelArticle from './page/NouvelArticle';
